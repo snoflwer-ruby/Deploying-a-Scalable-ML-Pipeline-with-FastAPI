@@ -1,0 +1,204 @@
+workclass: ?, Count: 380
+Precision: 0.6667 | Recall: 0.3636 | F1: 0.4706
+workclass: Federal-gov, Count: 159
+Precision: 0.7692 | Recall: 0.6897 | F1: 0.7273
+workclass: Local-gov, Count: 418
+Precision: 0.7059 | Recall: 0.6316 | F1: 0.6667
+workclass: Never-worked, Count: 3
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+workclass: Private, Count: 4,527
+Precision: 0.7391 | Recall: 0.6059 | F1: 0.6659
+workclass: Self-emp-inc, Count: 229
+Precision: 0.8060 | Recall: 0.8182 | F1: 0.8120
+workclass: Self-emp-not-inc, Count: 545
+Precision: 0.6750 | Recall: 0.5364 | F1: 0.5978
+workclass: State-gov, Count: 249
+Precision: 0.6957 | Recall: 0.7500 | F1: 0.7218
+workclass: Without-pay, Count: 3
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+education: 10th, Count: 186
+Precision: 0.3333 | Recall: 0.2500 | F1: 0.2857
+education: 11th, Count: 237
+Precision: 0.6667 | Recall: 0.1818 | F1: 0.2857
+education: 12th, Count: 83
+Precision: 1.0000 | Recall: 0.2308 | F1: 0.3750
+education: 1st-4th, Count: 37
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+education: 5th-6th, Count: 69
+Precision: 1.0000 | Recall: 0.3333 | F1: 0.5000
+education: 7th-8th, Count: 117
+Precision: 0.6667 | Recall: 0.2222 | F1: 0.3333
+education: 9th, Count: 103
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+education: Assoc-acdm, Count: 226
+Precision: 0.6038 | Recall: 0.6809 | F1: 0.6400
+education: Assoc-voc, Count: 280
+Precision: 0.6071 | Recall: 0.4928 | F1: 0.5440
+education: Bachelors, Count: 1,082
+Precision: 0.7631 | Recall: 0.7330 | F1: 0.7478
+education: Doctorate, Count: 76
+Precision: 0.9032 | Recall: 0.9180 | F1: 0.9106
+education: HS-grad, Count: 2,106
+Precision: 0.5991 | Recall: 0.3835 | F1: 0.4676
+education: Masters, Count: 350
+Precision: 0.8030 | Recall: 0.8238 | F1: 0.8133
+education: Preschool, Count: 11
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+education: Prof-school, Count: 117
+Precision: 0.8791 | Recall: 0.9195 | F1: 0.8989
+education: Some-college, Count: 1,433
+Precision: 0.7143 | Recall: 0.5166 | F1: 0.5996
+marital-status: Divorced, Count: 898
+Precision: 0.7917 | Recall: 0.4176 | F1: 0.5468
+marital-status: Married-AF-spouse, Count: 7
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+marital-status: Married-civ-spouse, Count: 2,997
+Precision: 0.7269 | Recall: 0.6565 | F1: 0.6899
+marital-status: Married-spouse-absent, Count: 76
+Precision: 1.0000 | Recall: 0.7500 | F1: 0.8571
+marital-status: Never-married, Count: 2,166
+Precision: 0.8200 | Recall: 0.4141 | F1: 0.5503
+marital-status: Separated, Count: 184
+Precision: 1.0000 | Recall: 0.4444 | F1: 0.6154
+marital-status: Widowed, Count: 185
+Precision: 0.8571 | Recall: 0.3529 | F1: 0.5000
+occupation: ?, Count: 383
+Precision: 0.6667 | Recall: 0.3636 | F1: 0.4706
+occupation: Adm-clerical, Count: 764
+Precision: 0.6389 | Recall: 0.4792 | F1: 0.5476
+occupation: Armed-Forces, Count: 2
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+occupation: Craft-repair, Count: 827
+Precision: 0.5758 | Recall: 0.3979 | F1: 0.4706
+occupation: Exec-managerial, Count: 793
+Precision: 0.7857 | Recall: 0.7775 | F1: 0.7816
+occupation: Farming-fishing, Count: 196
+Precision: 0.5333 | Recall: 0.4211 | F1: 0.4706
+occupation: Handlers-cleaners, Count: 261
+Precision: 0.4000 | Recall: 0.1250 | F1: 0.1905
+occupation: Machine-op-inspct, Count: 392
+Precision: 0.6000 | Recall: 0.4800 | F1: 0.5333
+occupation: Other-service, Count: 661
+Precision: 0.5714 | Recall: 0.2105 | F1: 0.3077
+occupation: Priv-house-serv, Count: 26
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+occupation: Prof-specialty, Count: 806
+Precision: 0.7812 | Recall: 0.7705 | F1: 0.7758
+occupation: Protective-serv, Count: 127
+Precision: 0.7812 | Recall: 0.5556 | F1: 0.6494
+occupation: Sales, Count: 779
+Precision: 0.7819 | Recall: 0.6203 | F1: 0.6918
+occupation: Tech-support, Count: 176
+Precision: 0.6905 | Recall: 0.5918 | F1: 0.6374
+occupation: Transport-moving, Count: 320
+Precision: 0.6364 | Recall: 0.3559 | F1: 0.4565
+relationship: Husband, Count: 2,660
+Precision: 0.7322 | Recall: 0.6545 | F1: 0.6912
+relationship: Not-in-family, Count: 1,688
+Precision: 0.8043 | Recall: 0.4253 | F1: 0.5564
+relationship: Other-relative, Count: 210
+Precision: 1.0000 | Recall: 0.3333 | F1: 0.5000
+relationship: Own-child, Count: 993
+Precision: 1.0000 | Recall: 0.3077 | F1: 0.4706
+relationship: Unmarried, Count: 681
+Precision: 0.8947 | Recall: 0.4359 | F1: 0.5862
+relationship: Wife, Count: 281
+Precision: 0.6718 | Recall: 0.6875 | F1: 0.6795
+race: Amer-Indian-Eskimo, Count: 66
+Precision: 0.6667 | Recall: 0.2222 | F1: 0.3333
+race: Asian-Pac-Islander, Count: 211
+Precision: 0.6905 | Recall: 0.5472 | F1: 0.6105
+race: Black, Count: 581
+Precision: 0.6383 | Recall: 0.4348 | F1: 0.5172
+race: Other, Count: 59
+Precision: 0.6000 | Recall: 0.6000 | F1: 0.6000
+race: White, Count: 5,596
+Precision: 0.7411 | Recall: 0.6354 | F1: 0.6842
+sex: Female, Count: 2,100
+Precision: 0.7267 | Recall: 0.5896 | F1: 0.6510
+sex: Male, Count: 4,413
+Precision: 0.7364 | Recall: 0.6260 | F1: 0.6767
+native-country: ?, Count: 137
+Precision: 0.6800 | Recall: 0.6296 | F1: 0.6538
+native-country: Cambodia, Count: 7
+Precision: 1.0000 | Recall: 0.3333 | F1: 0.5000
+native-country: Canada, Count: 20
+Precision: 0.8000 | Recall: 0.8000 | F1: 0.8000
+native-country: China, Count: 13
+Precision: 0.5000 | Recall: 0.5000 | F1: 0.5000
+native-country: Columbia, Count: 15
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Cuba, Count: 21
+Precision: 0.5000 | Recall: 0.5000 | F1: 0.5000
+native-country: Dominican-Republic, Count: 18
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Ecuador, Count: 7
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: El-Salvador, Count: 20
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+native-country: England, Count: 27
+Precision: 1.0000 | Recall: 0.7143 | F1: 0.8333
+native-country: France, Count: 3
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Germany, Count: 25
+Precision: 1.0000 | Recall: 0.3750 | F1: 0.5455
+native-country: Greece, Count: 3
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Guatemala, Count: 7
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Haiti, Count: 5
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Holand-Netherlands, Count: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Honduras, Count: 2
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Hong, Count: 4
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Hungary, Count: 3
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: India, Count: 22
+Precision: 0.6667 | Recall: 0.7273 | F1: 0.6957
+native-country: Iran, Count: 8
+Precision: 0.6667 | Recall: 0.5000 | F1: 0.5714
+native-country: Ireland, Count: 8
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Italy, Count: 18
+Precision: 0.8000 | Recall: 0.5000 | F1: 0.6154
+native-country: Jamaica, Count: 13
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Japan, Count: 15
+Precision: 0.8000 | Recall: 0.6667 | F1: 0.7273
+native-country: Laos, Count: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Mexico, Count: 121
+Precision: 0.7500 | Recall: 0.3333 | F1: 0.4615
+native-country: Nicaragua, Count: 11
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Outlying-US(Guam-USVI-etc), Count: 4
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Peru, Count: 6
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Philippines, Count: 38
+Precision: 0.7143 | Recall: 0.5556 | F1: 0.6250
+native-country: Poland, Count: 15
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Portugal, Count: 7
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Puerto-Rico, Count: 18
+Precision: 0.5000 | Recall: 0.5000 | F1: 0.5000
+native-country: Scotland, Count: 3
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: South, Count: 10
+Precision: 0.6667 | Recall: 0.5000 | F1: 0.5714
+native-country: Taiwan, Count: 9
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Thailand, Count: 2
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+native-country: Trinadad&Tobago, Count: 4
+Precision: 0.0000 | Recall: 1.0000 | F1: 0.0000
+native-country: United-States, Count: 5,823
+Precision: 0.7368 | Recall: 0.6272 | F1: 0.6776
+native-country: Vietnam, Count: 17
+Precision: 1.0000 | Recall: 0.0000 | F1: 0.0000
+native-country: Yugoslavia, Count: 2
+Precision: 0.5000 | Recall: 1.0000 | F1: 0.6667
