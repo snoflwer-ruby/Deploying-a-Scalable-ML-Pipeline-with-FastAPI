@@ -50,18 +50,41 @@ def test_inference(sample_data):
 
 
 # TODO: implement the second test. Change the function name and input as needed
-def test_two():
+def test_train_model(sample_data):
     """
-    # add description for the second test
+    Test that train_model returns a RandomForestClassifier.
     """
-    # Your code here
-    pass
+    cat_features = [
+        "workclass",
+        "education",
+        "marital-status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "native-country"
+    ]
+    X, y, encoder, lb = process_data(
+        sample_data,
+        categorical_features=cat_features,
+        label="salary",
+        training=True
+    )
+
+    model = train_model(X, y)
+    assert isinstance(model, RandomForestClassifier)
 
 
 # TODO: implement the third test. Change the function name and input as needed
-def test_three():
+def test_compute_model_metrics():
     """
-    # add description for the third test
+    Test that the model metrics return expected values.
     """
-    # Your code here
-    pass
+    y = np.array([0, 0, 1, 1])
+    preds = np.array([0, 0, 1, 1])
+
+    precision, recall, fbeta = compute_model_metrics(y, preds)
+
+    assert precision == 1.0
+    assert recall == 1.0
+    assert fbeta == 1.0
